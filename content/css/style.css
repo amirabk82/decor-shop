@@ -13,6 +13,11 @@ ul {
     /* height: 300px; */
 }
 
+.desktop-header-container {
+    width: 100%;
+    padding: 0 20px;
+}
+
 .desktop-header {
     justify-content: space-between;
     align-items: center;
